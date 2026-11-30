@@ -198,3 +198,18 @@ main section[tabindex="-1"]:focus { outline: none; }
 
 /* "reducir movimiento": el sistema base corta toda transición; acá se devuelve solo un fundido corto */
 .ar-calm .hdr__drop { transition: opacity .2s ease !important; clip-path: none !important; }
+
+/* ---------------------------------------------------------------- sello grande con el nombre debajo */
+:root { --hdr-top: 156px; }
+@media (min-width: 900px) and (max-height: 820px) { :root { --hdr-top: 128px; } }
+@media (max-width: 899px) { :root { --nav: 92px; --hdr-top: 92px; } }
+.hdr__brand { flex-direction: column; gap: 8px; font-size: 22px; letter-spacing: .1em; }
+.hdr__brand .brand-seal { width: 104px; height: 104px; border-width: 2px; }
+@media (min-width: 900px) and (max-height: 820px) {
+  .hdr__brand { gap: 6px; font-size: 19px; }
+  .hdr__brand .brand-seal { width: 82px; height: 82px; }
+}
+@media (max-width: 899px) {
+  .hdr__brand { gap: 4px; font-size: 14px; letter-spacing: .12em; }
+  .hdr__brand .brand-seal { width: 60px; height: 60px; border-width: 1px; }
+}
