@@ -213,3 +213,5 @@ main section[tabindex="-1"]:focus { outline: none; }
   .hdr__brand { gap: 4px; font-size: 14px; letter-spacing: .12em; }
   .hdr__brand .brand-seal { width: 60px; height: 60px; border-width: 1px; }
 }
+/* el sello nuevo trae su propio aro blanco: sin borde extra */
+.hdr__brand .brand-seal, .hdr__mini img { border: 0; }
